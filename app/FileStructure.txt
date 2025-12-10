@@ -1,0 +1,56 @@
+com.yourapp.expensetracker
+│
+├── core
+│   ├── network
+│   ├── database
+│   ├── di
+│   ├── utils
+│   └── base
+│       ├── BaseViewModel.kt
+│       ├── MviIntent.kt
+│       ├── MviState.kt
+│       └── MviEffect.kt
+│
+├── data
+│   ├── model
+│   ├── remote
+│   │   ├── api
+│   │   └── dto
+│   ├── local
+│   │   ├── dao
+│   │   └── entity
+│   ├── repository
+│   │   ├── ExpenseRepositoryImpl.kt
+│   └── mapper
+│
+├── domain
+│   ├── model
+│   ├── repository
+│   │   └── ExpenseRepository.kt
+│   └── usecase
+│       ├── AddExpenseUseCase.kt
+│       ├── GetExpensesUseCase.kt
+│       ├── DeleteExpenseUseCase.kt
+│       └── UpdateExpenseUseCase.kt
+│
+└── ui
+    ├── home
+    │   ├── HomeIntent.kt
+    │   ├── HomeState.kt
+    │   ├── HomeEffect.kt
+    │   ├── HomeViewModel.kt
+    │   ├── HomeScreen.kt  (Compose/XML)
+    │   └── components/
+    │
+    ├── addexpense
+    │   ├── AddExpenseIntent.kt
+    │   ├── AddExpenseState.kt
+    │   ├── AddExpenseEffect.kt
+    │   ├── AddExpenseViewModel.kt
+    │   ├── AddExpenseScreen.kt
+    │   └── components/
+    │
+    └── common
+        ├── UIComponents.kt
+        ├── Theme.kt
+        └── Navigation.kt
